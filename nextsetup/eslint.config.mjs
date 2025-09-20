@@ -20,6 +20,13 @@ const eslintConfig = [
       "next-env.d.ts",
     ],
   },
+  // Add custom rule overrides
+  {
+    files: ["**/*.{js,jsx,ts,tsx}"], // Required in flat config
+    rules: {
+      "@next/next/no-img-element": "off",
+    },
+  },
 ];
 
 export default eslintConfig;
