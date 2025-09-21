@@ -4,3 +4,7 @@ app
     about
     blog
         post-1
+
+
+
+To add a new page,we need to add a new folder in "app" folder and that folder should also have a page.js file
