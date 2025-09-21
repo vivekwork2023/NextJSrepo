@@ -1,0 +1,6 @@
+Next JS uses files & folders to define routtes
+
+app
+    about
+    blog
+        post-1
