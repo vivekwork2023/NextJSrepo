@@ -1,5 +1,5 @@
 export default function BlogPostPage( {params} ){
-    // this params is a default dynamic props that will be added in the nextJS when we use a [] 
+    // this params is a special dynamic default prop, that will be added in the nextJS when we use a [] 
     return (
         <main>
             <h1>
