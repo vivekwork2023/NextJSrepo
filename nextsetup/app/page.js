@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Header from "@/components/header"; // This @ is used because of the configuratins made on jsconfig.json
 
 export default function Home() {
   console.log("hello");
@@ -6,8 +7,7 @@ export default function Home() {
   // So the end jsx code will be sent to the client which will be rendered on the screen
   return (
     <main>
-      <img src="/logo.png" alt="A server surrounded by magic sparkles." />
-      <h1>Welcome to this NextJS Course!</h1>
+      <Header />
       <p>🔥 Let&apos;s get started! 🔥</p>
       <p> <Link href="/about"> About us </Link></p>
     </main>
