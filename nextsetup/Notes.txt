@@ -19,7 +19,7 @@ Lets say we create a fodler named component inside app and add a file header.js,
 
 ---- 
 
-As you already learned, there are some reserved filenames when working with NextJS.
+As you already learned, there are some reserved filenames when working with NextJS. These file names are reserved for certain uses.
 
 Important: These filenames are only reserved when creating them inside of the app/ folder (or any subfolder). Outside of the app/ folder, these filenames are not treated in any special way.
 
@@ -36,5 +36,7 @@ error.js => Fallback page for other errors (thrown by sibling pages or nested pa
 loading.js => Fallback page which is shown whilst sibling or nested pages (or layouts) are fetching data
 
 route.js => Allows you to create an API route (i.e., a page which does NOT return JSX code but instead data, e.g., in the JSON format)
+
+icon.png -> will be favicon
 
 ------
