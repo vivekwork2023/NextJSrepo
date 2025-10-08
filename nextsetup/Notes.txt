@@ -40,3 +40,5 @@ route.js => Allows you to create an API route (i.e., a page which does NOT retur
 icon.png -> will be favicon
 
 ------
+
+Root layout will be applied acrooss any any page rendered from the app
